@@ -210,7 +210,7 @@ These notes (and the accompanying demos) are open-source!
 Bug reports and pull requests welcome: [[https://github.com/inducer/numpde-notes]]
 
 \bigskip
-Copyright (C) 2020-22 Andreas Kloeckner
+Copyright (C) 2020-27 Andreas Kloeckner
 
 \bigskip
 \scriptsize
