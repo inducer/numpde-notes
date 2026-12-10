@@ -1,7 +1,7 @@
 #+TITLE: Numerical Methods for Partial Differential Equations
 #+SUBTITLE: CS555 / MATH552 / CSE510
 #+AUTHOR: Andreas Kloeckner
-#+DATE: Spring 2022
+#+DATE: Spring 2027
 
 * LaTeX header setup stuff                                         :noexport:
 
@@ -179,7 +179,7 @@ Idea: Use them to
 *** Class web page
 
 #+BEGIN_CENTER
-[[https://bit.ly/numpde-s22]]
+[[https://tinyurl.com/numpde-s27]]
 #+END_CENTER
 
 - Book Draft
