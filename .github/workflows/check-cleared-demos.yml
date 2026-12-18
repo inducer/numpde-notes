@@ -1,0 +1,30 @@
+name: Check cleared demos
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check-cleared-demos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+      - name: Install zsh
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y zsh
+      - name: Check that cleared demos match their sources
+        run: |
+          # Start from an empty output directory so removed sources are detected too.
+          rm -rf -- cleared-demos
+          ./update-cleared.sh
+          changes=$(git status --porcelain --untracked-files=all -- cleared-demos/)
+          if [ -n "$changes" ]; then
+            printf '%s\n' "$changes"
+            echo '::error::Cleared demos are out of date. Run ./update-cleared.sh, remove obsolete cleared notebooks, and commit the resulting changes.'
+            exit 1
+          fi
