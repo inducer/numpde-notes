@@ -2112,7 +2112,7 @@ Yes: $u_t+(u^2/2)_x=0$. Called *Burgers' Equation*.
 
 *** Burgers' Equation: Try FD Numerics
 
-\demolink{fv-hyperbolic}{ETBS for Volume Burgers}
+\demolink{fv-hyperbolic}{ETBS for Burgers}
 
 \bigskip
 What do you think of these results?
